@@ -1,0 +1,6 @@
+Model,Top-10 coverage
+BM25,1.0
+Dense,1.0
+Hybrid,1.0
+Hybrid + Cross-encoder,1.0
+Final,1.0

@@ -1,0 +1,46 @@
+query_id,doc_id,title,BM25 rank,Dense rank,Hybrid rank,Before reranking,Final rank,error_type
+23,2107.09767,Explainable AI Enabled Inspection of Business Process Prediction Models,27.0,33.0,14,13,7,Recovered by reranker
+23,2206.13888,Explaining Any ML Model? -- On Goals and Capabilities of XAI,11.0,29.0,9,9,22,Demoted by reranker
+23,1708.08296,"Explainable Artificial Intelligence: Understanding, Visualizing and Interpreting Deep Learning Models",2.0,14.0,2,2,26,Demoted by reranker
+23,2407.15780,Explaining Decisions in ML Models: a Parameterized Complexity Analysis,45.0,2.0,8,8,43,Demoted by reranker
+23,2305.11311,BELLA: Black box model Explanations by Local Linear Approximations,9.0,3.0,1,1,52,Demoted by reranker
+23,2104.06982,To Trust or Not to Trust a Regressor: Estimating and Explaining Trustworthiness of Regression Predictions,12.0,17.0,5,5,94,Demoted by reranker
+23,2406.08740,An AI Architecture with the Capability to Explain Recognition Results,,5.0,27,25,44,Not promoted by reranker
+23,1910.13016,bLIMEy: Surrogate Prediction Explanations Beyond LIME,,10.0,32,31,12,Not promoted by reranker
+23,2207.04154,TalkToModel: Explaining Machine Learning Models with Interactive Natural Language Conversations,8.0,67.0,13,29,3,Recovered by reranker
+6,2303.05143,ESCL: Equivariant Self-Contrastive Learning for Sentence Representations,92.0,7.0,19,17,41,Not promoted by reranker
+6,2107.07773,More Robust Dense Retrieval with Contrastive Dual Learning,19.0,4.0,2,2,3,Retrieved in top-10
+6,2508.03104,HiTeC: Hierarchical Contrastive Learning on Text-Attributed Hypergraph with Semantic-Aware Augmentation,14.0,16.0,4,4,14,Demoted by reranker
+6,2407.05054,Cross-Lingual Word Alignment for ASEAN Languages with Contrastive Learning,33.0,54.0,25,23,10,Recovered by reranker
+26,2407.14381,Improving GBDT Performance on Imbalanced Datasets: An Empirical Study of Class-Balanced Loss Functions,3.0,1.0,1,1,1,Retrieved in top-10
+26,1911.00996,A Study of Data Pre-processing Techniques for Imbalanced Biomedical Data Classification,54.0,9.0,13,13,10,Recovered by reranker
+26,1906.07413,Learning Imbalanced Datasets with Label-Distribution-Aware Margin Loss,13.0,5.0,7,7,26,Demoted by reranker
+26,1910.10806,GenSample: A Genetic Algorithm for Oversampling in Imbalanced Datasets,16.0,2.0,6,6,4,Retrieved in top-10
+26,2205.12117,Phased Progressive Learning with Coupling-Regulation-Imbalance Loss for Imbalanced Data Classification,7.0,13.0,8,8,18,Demoted by reranker
+26,2604.26024,Correcting Performance Estimation Bias in Imbalanced Classification with Minority Subconcepts,49.0,3.0,10,9,12,Demoted by reranker
+26,1903.00410,Improving fraud prediction with incremental data balancing technique for massive data streams,31.0,18.0,11,10,19,Demoted by reranker
+26,2303.06075,Long-tailed Classification from a Bayesian-decision-theory Perspective,90.0,16.0,25,23,17,Not promoted by reranker
+26,1910.13018,Predicting Louisiana Public High School Dropout through Imbalanced Learning Techniques,4.0,4.0,3,3,52,Demoted by reranker
+26,2303.03094,Benchmark of Data Preprocessing Methods for Imbalanced Classification,75.0,46.0,35,31,6,Recovered by reranker
+26,2407.10629,Balancing the Scales: Reinforcement Learning for Fair Classification,20.0,41.0,15,15,11,Not promoted by reranker
+26,2407.13768,Addressing Imbalance for Class Incremental Learning in Medical Image Classification,2.0,6.0,2,2,5,Retrieved in top-10
+7,2604.26348,ACPO: Anchor-Constrained Perceptual Optimization for Diffusion Models with No-Reference Quality Guidance,13.0,54.0,18,18,8,Recovered by reranker
+7,2208.04202,Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning,15.0,27.0,9,9,19,Demoted by reranker
+7,2311.17609,Curved Diffusion: A Generative Model With Optical Geometry Control,77.0,10.0,21,21,32,Not promoted by reranker
+7,2407.05209,VisioBlend: Sketch and Stroke-Guided Denoising Diffusion Probabilistic Model for Realistic Image Generation,27.0,3.0,4,4,2,Retrieved in top-10
+7,2407.11594,DiNO-Diffusion. Scaling Medical Diffusion via Self-Supervised Pre-Training,1.0,96.0,16,17,13,Not promoted by reranker
+7,2407.04493,PROUD: PaRetO-gUided Diffusion Model for Multi-objective Generation,48.0,9.0,13,13,62,Not promoted by reranker
+7,2208.12242,DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation,47.0,,88,87,4,Recovered by reranker
+7,2407.06124,Structured Generations: Using Hierarchical Clusters to guide Diffusion Models,,1.0,40,40,10,Recovered by reranker
+7,2404.05980,Tackling Structural Hallucination in Image Translation with Local Diffusion,10.0,13.0,3,3,28,Demoted by reranker
+7,2407.12173,Beta Sampling is All You Need: Efficient Image Generation Strategy for Diffusion Models using Stepwise Spectral Analysis,26.0,4.0,5,5,14,Demoted by reranker
+7,2306.01654,Insights into Closed-form IPM-GAN Discriminator Guidance for Diffusion Modeling,46.0,43.0,31,31,7,Recovered by reranker
+7,2503.07050,TIDE : Temporal-Aware Sparse Autoencoders for Interpretable Diffusion Transformers in Image Generation,4.0,50.0,10,10,9,Retrieved in top-10
+7,2604.25299,The Thinking Pixel: Recursive Sparse Reasoning in Multimodal Diffusion Latents,9.0,,48,47,25,Not promoted by reranker
+7,2211.01324,eDiff-I: Text-to-Image Diffusion Models with an Ensemble of Expert Denoisers,2.0,5.0,1,1,12,Demoted by reranker
+7,2108.01285,Toward Spatially Unbiased Generative Models,65.0,7.0,15,15,68,Not promoted by reranker
+18,1910.14609,Can adversarial training learn image captioning ?,56.0,19.0,16,16,10,Recovered by reranker
+18,2407.06079,Layered Diffusion Model for One-Shot High Resolution Text-to-Image Synthesis,7.0,69.0,12,12,1,Recovered by reranker
+18,2407.10683,Addressing Image Hallucination in Text-to-Image Generation through Factual Image Retrieval,,9.0,34,34,43,Not promoted by reranker
+18,2508.09168,SVGen: Interpretable Vector Graphics Generation with Large Language Models,50.0,96.0,27,27,14,Not promoted by reranker
+18,1910.04056,Text-to-Image Synthesis Based on Machine Generated Captions,19.0,14.0,5,5,22,Demoted by reranker

@@ -1,0 +1,151 @@
+model,query_id,query,nDCG@10,AP,RR
+BM25,0,Efficient attention mechanisms for long sequences,0.40981025336422,0.5530506239819475,0.2
+BM25,1,Uncertainty estimation in deep neural networks,0.6693740530200357,0.8003616950207857,0.3333333333333333
+BM25,2,Approximate nearest neighbor search for high dimensional vectors,0.8731433999080476,0.8288747931605075,0.5
+BM25,3,Knowledge distillation from large models to smaller models,0.5666445186342806,0.6341098266718093,1.0
+BM25,4,Retrieval augmented generation for language models,0.7271515232263316,0.7108941491536863,1.0
+BM25,5,Learning to rank documents in information retrieval,0.3995446946789179,0.4844480998780831,0.1111111111111111
+BM25,6,Contrastive learning of text embeddings,0.42546599800298185,0.6283952732579735,0.07142857142857142
+BM25,7,Diffusion models for image generation,0.7224117241296841,0.6992029035965937,1.0
+BM25,8,Graph neural networks for recommendation systems,0.652109485500533,0.8192039736066041,1.0
+BM25,9,Calibration of neural network predictions,0.6933248925996927,0.94497570283174,0.5
+BM25,10,Self-supervised learning for image representations,0.7117359827428672,0.57358726964287,1.0
+BM25,11,Parameter efficient fine tuning of large language models,0.665500430528152,0.6570777786612324,0.3333333333333333
+BM25,12,Sparse and dense representations for document retrieval,0.547067826429731,0.7196407780386107,0.2
+BM25,13,Mixture of experts architectures,0.6742512645884485,0.655682147020472,0.5
+BM25,14,Reinforcement learning from human feedback,0.7916472565189693,0.7205836909231778,1.0
+BM25,15,Training neural networks with limited labeled data,0.7279512124858056,0.43170716160828176,1.0
+BM25,16,Reducing the memory requirements of transformer models,0.5913250786970091,0.4670594409085701,1.0
+BM25,17,Detecting inputs outside the training distribution,0.8122418648457495,0.6986398677376048,1.0
+BM25,18,Generating images from natural language descriptions,0.43723612815275903,0.546470058459852,0.14285714285714285
+BM25,19,Improving factual accuracy of generated answers,0.8590331472570639,0.6855262724006722,1.0
+BM25,20,Learning representations without manual annotations,0.3365112368991589,0.3515396056373556,0.1
+BM25,21,Transferring knowledge between different tasks,0.7437924315970612,0.5227167639610967,0.5
+BM25,22,Preventing neural networks from forgetting previous tasks,0.9432379215722528,0.8392723313905579,1.0
+BM25,23,Explaining individual predictions of machine learning models,0.5009296582536878,0.5552745865245865,0.5
+BM25,24,Finding relevant documents without exact keyword matching,0.4413557405529952,0.5693357171928601,0.07692307692307693
+BM25,25,Combining predictions of multiple neural networks,0.47323780179139285,0.2772639678997724,0.5
+BM25,26,Handling imbalanced classes in classification tasks,0.6113737423276704,0.6504560233271982,0.5
+BM25,27,Identifying biased predictions in machine learning systems,0.31098276300794586,0.39270468588650403,0.022727272727272728
+BM25,28,Learning useful representations of users and items from interactions,0.8340611153182703,0.598336975924539,1.0
+BM25,29,Reducing computational costs during neural network inference,0.6358283830274569,0.5788010620383892,1.0
+Dense,0,Efficient attention mechanisms for long sequences,0.6821022741997647,0.6228343194083068,1.0
+Dense,1,Uncertainty estimation in deep neural networks,0.896950440281068,0.7651184307009445,1.0
+Dense,2,Approximate nearest neighbor search for high dimensional vectors,0.682078179953201,0.8134845967372453,0.5
+Dense,3,Knowledge distillation from large models to smaller models,0.6212246803154599,0.6683071486477059,1.0
+Dense,4,Retrieval augmented generation for language models,0.7713210055292575,0.6281902307396942,1.0
+Dense,5,Learning to rank documents in information retrieval,0.5584890825642881,0.6716314775041555,0.5
+Dense,6,Contrastive learning of text embeddings,0.5981846181628128,0.5676132596093911,0.25
+Dense,7,Diffusion models for image generation,0.8088720434739953,0.5928060873715109,1.0
+Dense,8,Graph neural networks for recommendation systems,0.7000750824181563,0.6851021216567434,1.0
+Dense,9,Calibration of neural network predictions,0.9537125187088152,0.7472216476104507,1.0
+Dense,10,Self-supervised learning for image representations,0.6056906122838638,0.7667567454924926,1.0
+Dense,11,Parameter efficient fine tuning of large language models,0.6194274225257378,0.6182808908385824,1.0
+Dense,12,Sparse and dense representations for document retrieval,0.74376775421579,0.8653846153846154,0.5
+Dense,13,Mixture of experts architectures,0.5021344081602837,0.5724167439540823,0.14285714285714285
+Dense,14,Reinforcement learning from human feedback,0.6426176375450375,0.48896317533881606,0.5
+Dense,15,Training neural networks with limited labeled data,0.33333333333333337,0.44620053112708075,0.02857142857142857
+Dense,16,Reducing the memory requirements of transformer models,0.6073507735342446,0.7175134139677375,0.3333333333333333
+Dense,17,Detecting inputs outside the training distribution,0.8307078519737278,0.576786885991855,1.0
+Dense,18,Generating images from natural language descriptions,0.41454904075661475,0.5243131467235934,0.1111111111111111
+Dense,19,Improving factual accuracy of generated answers,0.7811726593824067,0.5987871339187599,1.0
+Dense,20,Learning representations without manual annotations,0.5545896874781012,0.42101588680455027,1.0
+Dense,21,Transferring knowledge between different tasks,0.8437289933844668,0.5814372390974172,1.0
+Dense,22,Preventing neural networks from forgetting previous tasks,0.8878984756873929,0.801752073387003,1.0
+Dense,23,Explaining individual predictions of machine learning models,0.6249549043094221,0.6734354778154178,0.5
+Dense,24,Finding relevant documents without exact keyword matching,0.6593007041766438,0.6462885360100347,0.5
+Dense,25,Combining predictions of multiple neural networks,0.836647121296478,0.428749726841091,1.0
+Dense,26,Handling imbalanced classes in classification tasks,0.8623893785099408,0.7209091772588367,1.0
+Dense,27,Identifying biased predictions in machine learning systems,0.6730006154281736,0.5855175656769172,0.5
+Dense,28,Learning useful representations of users and items from interactions,0.8566545804700256,0.5511415658246549,1.0
+Dense,29,Reducing computational costs during neural network inference,0.797441512093282,0.5100235000424908,1.0
+Hybrid,0,Efficient attention mechanisms for long sequences,0.5552650046437387,0.8216671017701007,0.5
+Hybrid,1,Uncertainty estimation in deep neural networks,0.7476660540889449,0.8839517195466962,0.5
+Hybrid,2,Approximate nearest neighbor search for high dimensional vectors,0.8731433999080476,0.9283799533799534,0.5
+Hybrid,3,Knowledge distillation from large models to smaller models,0.5921627018446607,0.6974564330262634,1.0
+Hybrid,4,Retrieval augmented generation for language models,0.7638363845663056,0.7777429491632186,1.0
+Hybrid,5,Learning to rank documents in information retrieval,0.5692548086400767,0.7413905598496116,0.25
+Hybrid,6,Contrastive learning of text embeddings,0.657024610694024,0.7984929162318514,0.5
+Hybrid,7,Diffusion models for image generation,0.7599627620744219,0.8260292237886168,1.0
+Hybrid,8,Graph neural networks for recommendation systems,0.7848489159684606,0.865115963011617,1.0
+Hybrid,9,Calibration of neural network predictions,0.8671291776065881,0.9394351971557855,1.0
+Hybrid,10,Self-supervised learning for image representations,0.7217122334620621,0.7344557073799914,1.0
+Hybrid,11,Parameter efficient fine tuning of large language models,0.8145345535880328,0.8534983213212656,1.0
+Hybrid,12,Sparse and dense representations for document retrieval,0.7837281957250215,0.8926594746716697,0.25
+Hybrid,13,Mixture of experts architectures,0.693355434601333,0.8187324265873714,0.25
+Hybrid,14,Reinforcement learning from human feedback,0.8532721558012799,0.8999800135212961,0.5
+Hybrid,15,Training neural networks with limited labeled data,0.6586049081008054,0.777697462979438,1.0
+Hybrid,16,Reducing the memory requirements of transformer models,0.8229488884539845,0.8461749279729576,1.0
+Hybrid,17,Detecting inputs outside the training distribution,0.9368077570869662,0.8930224163091811,1.0
+Hybrid,18,Generating images from natural language descriptions,0.44886214878017466,0.7870979364488585,0.2
+Hybrid,19,Improving factual accuracy of generated answers,0.9095430364058892,0.7559320879240501,1.0
+Hybrid,20,Learning representations without manual annotations,0.566265103764578,0.7621770406861597,0.5
+Hybrid,21,Transferring knowledge between different tasks,0.8803485966094551,0.8945592556630788,1.0
+Hybrid,22,Preventing neural networks from forgetting previous tasks,0.857277523753439,0.9559562855918353,1.0
+Hybrid,23,Explaining individual predictions of machine learning models,0.7517393487270699,0.895332879260964,1.0
+Hybrid,24,Finding relevant documents without exact keyword matching,0.6593007041766438,0.8299853494434773,0.5
+Hybrid,25,Combining predictions of multiple neural networks,0.5489324211978341,0.537399034239765,0.5
+Hybrid,26,Handling imbalanced classes in classification tasks,0.8358761963562928,0.8025661707865249,1.0
+Hybrid,27,Identifying biased predictions in machine learning systems,0.3649302102017379,0.8544668183175596,0.058823529411764705
+Hybrid,28,Learning useful representations of users and items from interactions,0.8335573141981406,0.764214386490521,1.0
+Hybrid,29,Reducing computational costs during neural network inference,0.7934623375569917,0.8884253865289695,1.0
+Hybrid + Cross-encoder,0,Efficient attention mechanisms for long sequences,0.6988885181496468,0.8039574755872411,1.0
+Hybrid + Cross-encoder,1,Uncertainty estimation in deep neural networks,0.7414997428547777,0.8273663950301006,1.0
+Hybrid + Cross-encoder,2,Approximate nearest neighbor search for high dimensional vectors,0.9159984600866199,0.9121711621711622,1.0
+Hybrid + Cross-encoder,3,Knowledge distillation from large models to smaller models,0.8235865181817077,0.8438814499129859,1.0
+Hybrid + Cross-encoder,4,Retrieval augmented generation for language models,0.7932191042356416,0.7998429613670693,1.0
+Hybrid + Cross-encoder,5,Learning to rank documents in information retrieval,0.8804495426564425,0.7759969692404919,1.0
+Hybrid + Cross-encoder,6,Contrastive learning of text embeddings,0.6332712735111882,0.7833825373001191,0.3333333333333333
+Hybrid + Cross-encoder,7,Diffusion models for image generation,0.6447478862954972,0.7498077572148872,0.5
+Hybrid + Cross-encoder,8,Graph neural networks for recommendation systems,0.8274601406735915,0.8076200317696915,1.0
+Hybrid + Cross-encoder,9,Calibration of neural network predictions,0.8187236973271445,0.9015686274509803,1.0
+Hybrid + Cross-encoder,10,Self-supervised learning for image representations,0.9086768598011257,0.6862740091845746,1.0
+Hybrid + Cross-encoder,11,Parameter efficient fine tuning of large language models,0.8926382747840401,0.7790539778711307,1.0
+Hybrid + Cross-encoder,12,Sparse and dense representations for document retrieval,0.7749366673413792,0.8120830778070598,0.3333333333333333
+Hybrid + Cross-encoder,13,Mixture of experts architectures,0.653503049187153,0.7664421207728719,0.3333333333333333
+Hybrid + Cross-encoder,14,Reinforcement learning from human feedback,0.8000633122016705,0.7323341001236953,1.0
+Hybrid + Cross-encoder,15,Training neural networks with limited labeled data,0.8376318198599177,0.6134449080269193,1.0
+Hybrid + Cross-encoder,16,Reducing the memory requirements of transformer models,0.759863089490471,0.7008680699306971,0.5
+Hybrid + Cross-encoder,17,Detecting inputs outside the training distribution,0.9368077570869662,0.8690332520797126,1.0
+Hybrid + Cross-encoder,18,Generating images from natural language descriptions,0.6519073542846188,0.7403838530438378,1.0
+Hybrid + Cross-encoder,19,Improving factual accuracy of generated answers,0.8848364951460378,0.7143944736532881,1.0
+Hybrid + Cross-encoder,20,Learning representations without manual annotations,0.7331748023528911,0.6933779065730653,1.0
+Hybrid + Cross-encoder,21,Transferring knowledge between different tasks,0.8446849276286178,0.8449259873938118,1.0
+Hybrid + Cross-encoder,22,Preventing neural networks from forgetting previous tasks,0.9014470060563651,0.8950470994776971,1.0
+Hybrid + Cross-encoder,23,Explaining individual predictions of machine learning models,0.4527235483350031,0.6353763634842239,0.3333333333333333
+Hybrid + Cross-encoder,24,Finding relevant documents without exact keyword matching,0.7170393013787124,0.6776826189729167,0.3333333333333333
+Hybrid + Cross-encoder,25,Combining predictions of multiple neural networks,0.720029417281915,0.5783481174323742,1.0
+Hybrid + Cross-encoder,26,Handling imbalanced classes in classification tasks,0.6335582685751193,0.6985899517613545,1.0
+Hybrid + Cross-encoder,27,Identifying biased predictions in machine learning systems,0.863817676987306,0.6901996971380415,1.0
+Hybrid + Cross-encoder,28,Learning useful representations of users and items from interactions,0.9053206285482488,0.8564764229845098,1.0
+Hybrid + Cross-encoder,29,Reducing computational costs during neural network inference,0.806493476686957,0.7421383765807831,1.0
+Final,0,Efficient attention mechanisms for long sequences,0.6988885181496468,0.8039574755872411,1.0
+Final,1,Uncertainty estimation in deep neural networks,0.7414997428547777,0.8310326963680681,1.0
+Final,2,Approximate nearest neighbor search for high dimensional vectors,0.9159984600866199,0.9121711621711622,1.0
+Final,3,Knowledge distillation from large models to smaller models,0.8235865181817077,0.8391914633025233,1.0
+Final,4,Retrieval augmented generation for language models,0.7932191042356416,0.7998429613670693,1.0
+Final,5,Learning to rank documents in information retrieval,0.8804495426564425,0.7759969692404919,1.0
+Final,6,Contrastive learning of text embeddings,0.6332712735111882,0.7845990966482813,0.3333333333333333
+Final,7,Diffusion models for image generation,0.6447478862954972,0.7497404769310779,0.5
+Final,8,Graph neural networks for recommendation systems,0.8274601406735915,0.8076200317696915,1.0
+Final,9,Calibration of neural network predictions,0.8187236973271445,0.9017488076311606,1.0
+Final,10,Self-supervised learning for image representations,0.9086768598011257,0.6888532330722413,1.0
+Final,11,Parameter efficient fine tuning of large language models,0.8926382747840401,0.7790539778711307,1.0
+Final,12,Sparse and dense representations for document retrieval,0.7749366673413792,0.8120830778070598,0.3333333333333333
+Final,13,Mixture of experts architectures,0.653503049187153,0.7516799305925518,0.3333333333333333
+Final,14,Reinforcement learning from human feedback,0.8000633122016705,0.7323341001236953,1.0
+Final,15,Training neural networks with limited labeled data,0.8376318198599177,0.6403469153987519,1.0
+Final,16,Reducing the memory requirements of transformer models,0.759863089490471,0.7000605088235111,0.5
+Final,17,Detecting inputs outside the training distribution,0.9368077570869662,0.8690332520797126,1.0
+Final,18,Generating images from natural language descriptions,0.6519073542846188,0.7403838530438378,1.0
+Final,19,Improving factual accuracy of generated answers,0.8848364951460378,0.7143944736532881,1.0
+Final,20,Learning representations without manual annotations,0.7331748023528911,0.748346943555436,1.0
+Final,21,Transferring knowledge between different tasks,0.8909724089198027,0.7984091227471501,1.0
+Final,22,Preventing neural networks from forgetting previous tasks,0.9014470060563651,0.9003591484060446,1.0
+Final,23,Explaining individual predictions of machine learning models,0.4527235483350031,0.6353763634842239,0.3333333333333333
+Final,24,Finding relevant documents without exact keyword matching,0.7170393013787124,0.6776826189729167,0.3333333333333333
+Final,25,Combining predictions of multiple neural networks,0.7166471451718194,0.528649566119416,1.0
+Final,26,Handling imbalanced classes in classification tasks,0.6335582685751193,0.69987619412895,1.0
+Final,27,Identifying biased predictions in machine learning systems,0.863817676987306,0.7042644036008483,1.0
+Final,28,Learning useful representations of users and items from interactions,0.9053206285482488,0.8564764229845098,1.0
+Final,29,Reducing computational costs during neural network inference,0.806493476686957,0.7421383765807831,1.0

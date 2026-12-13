@@ -1,0 +1,31 @@
+query_id,query
+0,Efficient attention mechanisms for long sequences
+1,Uncertainty estimation in deep neural networks
+2,Approximate nearest neighbor search for high dimensional vectors
+3,Knowledge distillation from large models to smaller models
+4,Retrieval augmented generation for language models
+5,Learning to rank documents in information retrieval
+6,Contrastive learning of text embeddings
+7,Diffusion models for image generation
+8,Graph neural networks for recommendation systems
+9,Calibration of neural network predictions
+10,Self-supervised learning for image representations
+11,Parameter efficient fine tuning of large language models
+12,Sparse and dense representations for document retrieval
+13,Mixture of experts architectures
+14,Reinforcement learning from human feedback
+15,Training neural networks with limited labeled data
+16,Reducing the memory requirements of transformer models
+17,Detecting inputs outside the training distribution
+18,Generating images from natural language descriptions
+19,Improving factual accuracy of generated answers
+20,Learning representations without manual annotations
+21,Transferring knowledge between different tasks
+22,Preventing neural networks from forgetting previous tasks
+23,Explaining individual predictions of machine learning models
+24,Finding relevant documents without exact keyword matching
+25,Combining predictions of multiple neural networks
+26,Handling imbalanced classes in classification tasks
+27,Identifying biased predictions in machine learning systems
+28,Learning useful representations of users and items from interactions
+29,Reducing computational costs during neural network inference

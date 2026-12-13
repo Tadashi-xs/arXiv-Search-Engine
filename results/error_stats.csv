@@ -1,0 +1,6 @@
+query_id,Demoted by reranker,Not promoted by reranker,Recovered by reranker,Retrieved in top-10
+6,1,1,1,1
+7,4,5,4,2
+18,1,2,2,0
+23,5,2,2,0
+26,5,2,2,3
